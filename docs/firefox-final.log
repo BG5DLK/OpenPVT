@@ -1,0 +1,4 @@
+firefox 144.0.2 native key, display and partial report passed
+firefox classic full virtual-clock protocol, CSV download and report passed; 95 valid RTs
+firefox brief full virtual-clock protocol, CSV download and report passed; 65 valid RTs
+firefox focus-loss termination passed; no page errors

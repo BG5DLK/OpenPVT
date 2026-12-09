@@ -1,0 +1,6 @@
+brief.csv 31 valid RTs; 11 metrics reproduced
+classic.csv 54 valid RTs; 11 metrics reproduced
+chromium-brief.csv 60 valid RTs; 11 metrics reproduced
+chromium-classic.csv 96 valid RTs; 11 metrics reproduced
+firefox-brief.csv 65 valid RTs; 11 metrics reproduced
+firefox-classic.csv 95 valid RTs; 11 metrics reproduced

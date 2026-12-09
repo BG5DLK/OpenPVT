@@ -1,0 +1,4 @@
+chromium 156.0.8078.79 native key, display and partial report passed
+chromium classic full virtual-clock protocol, CSV download and report passed; 96 valid RTs
+chromium brief full virtual-clock protocol, CSV download and report passed; 60 valid RTs
+chromium focus-loss termination passed; no page errors
